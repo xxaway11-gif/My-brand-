@@ -1,0 +1,6 @@
+{
+  "name": "GlowSkin NG",
+  "description": "Original skincare products for acne, dark spots, and uneven skin tone in Nigeria. Pay on delivery available with nationwide shipping from Abuja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
