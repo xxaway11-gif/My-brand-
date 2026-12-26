@@ -26,7 +26,7 @@ export function Footer() {
 
   return (
     <>
-      <footer className="bg-[#FFFBF5] border-t border-[#241A14]/10 pt-14 pb-24 md:pb-12 text-[#241A14]">
+      <footer className="bg-[#FFFBF5] border-t border-[#241A14]/10 pt-14 pb-[calc(6rem+env(safe-area-inset-bottom))] md:pb-12 text-[#241A14]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-[#241A14]/10">
             {/* Brand */}

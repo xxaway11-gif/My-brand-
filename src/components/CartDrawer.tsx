@@ -138,14 +138,14 @@ export function CartDrawer({
                 Order #{checkedOutOrderId} Placed
               </h3>
               <p className="mt-3 text-[15px] leading-[1.65] text-[#594A40] max-w-xs">
-                Thank you for shopping with LUMIÈRE Skin. Your order is confirmed and being prepared for express dispatch.
+                Thank you for your order. A confirmation email has been sent to you. Your order will ship within 24 hours.
               </p>
               <button
                 type="button"
                 onClick={onClose}
                 className="mt-8 rounded-full bg-[#241A14] hover:bg-[#3A2B22] text-[#FFFBF5] text-[14px] font-semibold px-7 py-3 transition-colors cursor-pointer"
               >
-                Continue Exploring
+                Continue Shopping
               </button>
             </div>
           ) : items.length === 0 ? (

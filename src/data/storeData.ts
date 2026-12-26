@@ -28,7 +28,7 @@ export const BEST_SELLERS: Product[] = [
     oldPriceUsd: 54,
     rating: '4.9',
     reviewCount: 2314,
-    image: '/src/assets/images/lumiere_vitamin_c_serum_1798247173950.jpg',
+    image: '/src/assets/images/lumiere_labeled_serum_1798249519132.jpg',
     imageAlt: 'LUMIÈRE Vitamin C Brightening Serum 15% amber glass dropper bottle on ivory travertine',
   },
   {
@@ -42,7 +42,7 @@ export const BEST_SELLERS: Product[] = [
     oldPriceUsd: 32,
     rating: '4.8',
     reviewCount: 1876,
-    image: '/src/assets/images/product_acne_face_wash_1798246878312.jpg',
+    image: '/src/assets/images/lumiere_labeled_cleanser_1798249519359.jpg',
     imageAlt: 'LUMIÈRE Gentle Foaming Cleanser frosted pump bottle on beige limestone',
   },
   {
@@ -56,7 +56,7 @@ export const BEST_SELLERS: Product[] = [
     oldPriceUsd: 59,
     rating: '4.9',
     reviewCount: 3102,
-    image: '/src/assets/images/lumiere_hydra_moisturizer_1798247174490.jpg',
+    image: '/src/assets/images/lumiere_labeled_moisturizer_1798249520172.jpg',
     imageAlt: 'LUMIÈRE Hydra Glow Moisturizer frosted glass jar with champagne gold lid and cream swatch',
   },
   {
@@ -70,7 +70,7 @@ export const BEST_SELLERS: Product[] = [
     oldPriceUsd: 38,
     rating: '5.0',
     reviewCount: 2540,
-    image: '/src/assets/images/product_sunscreen_spf50_1798246878647.jpg',
+    image: '/src/assets/images/lumiere_labeled_sunscreen_1798249520008.jpg',
     imageAlt: 'LUMIÈRE Invisible Sunscreen SPF 50 matte ivory tube with clear gel swatch',
   },
 ];
