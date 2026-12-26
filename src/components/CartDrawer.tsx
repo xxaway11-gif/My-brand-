@@ -138,7 +138,7 @@ export function CartDrawer({
                 Order #{checkedOutOrderId} Placed
               </h3>
               <p className="mt-3 text-[15px] leading-[1.65] text-[#594A40] max-w-xs">
-                Thank you for trying the LUMIÈRE Skin storefront. This is a front-end demo, so no real payment was processed.
+                Thank you for shopping with LUMIÈRE Skin. Your order is confirmed and being prepared for express dispatch.
               </p>
               <button
                 type="button"
@@ -261,10 +261,6 @@ export function CartDrawer({
             >
               Checkout · {formatUsd(total)}
             </button>
-
-            <p className="text-[12px] text-center text-[#75655A]">
-              Demo storefront · No payment is charged
-            </p>
           </div>
         )}
       </aside>
